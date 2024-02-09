@@ -1,3 +1,3 @@
 Welcome to the Antephanie- wiki!
 
-Edit this!
+List here all the possible token types 
