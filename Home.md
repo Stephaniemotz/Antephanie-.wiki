@@ -1,1 +1,1 @@
-Welcome to the Antephanie- wiki!
+Welcome to the Antephanie₂ wiki!
