@@ -1,4 +1,4 @@
-                                               Welcome to the Antephanie₂ wiki!
+                                          Welcome to the Antephanie₂ wiki!
 
 ## Operators
 Minus: [S] (Sulfur)
