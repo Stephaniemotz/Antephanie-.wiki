@@ -1,5 +1,6 @@
                                                Welcome to the Antephanie₂ wiki!
-### Tokens:
+
+# Tokens:
 ## Operators
 Minus: [S] (Sulfur)
 
