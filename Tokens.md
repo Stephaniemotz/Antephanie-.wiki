@@ -54,7 +54,8 @@ Int, Double, Identifier: This will be used to only take in float numbers, to rep
 
 ## Comments
 
-Comments: H20
+Start Comments: #H20
+End Comments H20#
 
 ## Delimeters
 LParen: (
