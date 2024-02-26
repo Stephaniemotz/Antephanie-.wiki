@@ -73,7 +73,7 @@ RBrace: }
 
 Comma: ,
 
-Period: .
+Period: 'Periodic'
 
 Semi: ;
 
