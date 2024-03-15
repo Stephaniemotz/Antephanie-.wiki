@@ -97,7 +97,7 @@ While: Balance
 
 Do-While: 
 
-## Expression
+## Expressions
 Literal:
 
 Binary:
