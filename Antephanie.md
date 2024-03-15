@@ -83,3 +83,15 @@ Semi: ;
 Colon: :
 
 # Parser
+## Decision Making
+If-Else: Reactants-Products
+Switch: Experiments, Reaction
+## Looping
+For: Yields
+While: Balance
+Do-While: 
+## Expression
+Literal:
+Binary:
+Unary:
+Grouping: 
