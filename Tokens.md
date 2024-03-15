@@ -1,6 +1,6 @@
                                           Welcome to the Antephanie₂ wiki!
-
-## Operators
+# Lexer
+## Arithmetic Operators
 Minus: [S] (Sulfur)
 
 Plus: [P] (Phosphorus)
@@ -11,29 +11,6 @@ Div: [Dy] (Dysprosium)
 
 Mod: [Mo] (Molybdenum)
 
-Or: [O] (Oxygen)
-
-And: [Am] (Americium)
-
-Not: [No] (Nobelium)
-
-LOr: [Lr] (Lawrencium)
-
-LAnd: [Al] (Aluminium)
-
-LNot: [Lu] (Lutetium)
-
-LessThan: [La] (Lanthanum) 
-
-GreaterThan [Ga] (Gallium)
-
-LessEq: [Li] (Lithium)
-
-GreatEq: [Ge] (Germanium)
-
-Equal: [Eu] (Europium)
-
-NotEqual: [Ne] (Neon)
 ## Assignment Operators
 TimesEqual: [Te] (Tellurium)
 
@@ -47,6 +24,32 @@ MinusEqual: [Mn] (Manganese)
 Increment: [In] (Indium)
 
 Decrement: [Md] (Mendelevium)
+
+## Comparison Operators
+LessThan: [La] (Lanthanum) 
+
+GreaterThan [Ga] (Gallium)
+
+LessEq: [Li] (Lithium)
+
+GreatEq: [Ge] (Germanium)
+
+Equal: [Eu] (Europium)
+
+NotEqual: [Ne] (Neon)
+
+## Logical Operations
+Or: [O] (Oxygen)
+
+And: [Am] (Americium)
+
+Not: [No] (Nobelium)
+
+LOr: [Lr] (Lawrencium)
+
+LAnd: [Al] (Aluminium)
+
+LNot: [Lu] (Lutetium)
 
 ## Literals 
 
@@ -78,3 +81,5 @@ Period: 'Periodic'
 Semi: ;
 
 Colon: :
+
+# Parser
