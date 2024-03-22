@@ -98,11 +98,11 @@ While: Balance
 Do-While: Lab-Report
 
 ## Expressions
-Literal:
+Literal: Alkali Metals
 
-Binary:
+Binary: Alkaline Earth Metals
 
-Unary:
+Unary: Non-metals
 
-Grouping: 
+Grouping: Transition Metals
 
