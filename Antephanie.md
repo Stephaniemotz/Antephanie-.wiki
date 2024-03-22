@@ -87,7 +87,7 @@ Colon: :
 
 If-Else: Reactants-Products
 
-Switch: Experiments, Reaction
+Switch, Case: Experiments, Reaction
 
 ## Looping
 
@@ -95,7 +95,7 @@ For: Yields
 
 While: Balance
 
-Do-While: 
+Do-While: Lab-Report
 
 ## Expressions
 Literal:
