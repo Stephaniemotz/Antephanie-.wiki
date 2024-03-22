@@ -55,6 +55,8 @@ LNot: [Lu] (Lutetium)
 
 Int, Double, Identifier: This will be used to only take in float numbers, to represent atomic weight.
 
+Print: Formula
+
 ## Comments
 
 Start Comments: #H20
