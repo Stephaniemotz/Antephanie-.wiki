@@ -1,1 +1,1 @@
-                          Created by _Antephanie- Anfal Al-Hussaini and Stephanie Motz_
+                                  Created by Antephanie- Anfal Al-Hussaini and Stephanie Motz
