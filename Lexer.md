@@ -1,5 +1,3 @@
-                                          Welcome to the Antephanie₂ wiki!
-# Lexer
 ## Arithmetic Operators
 Minus: [S] (Sulfur)
 
