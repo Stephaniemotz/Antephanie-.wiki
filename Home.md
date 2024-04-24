@@ -1,3 +1,3 @@
                                          Welcome to the Antephanie₂ wiki!
 
-Here you will find the tokens for our programming language including the Lexer Generator and the Parser Generator. Data types, expressions, and statements supported in our language will be described with the Antephanie translation. 
+Here you will find the tokens for our programming language including the Lexer Generator and the Parser Generator. Data types, expressions, and statements supported in our language will be described with the Antephanie translation. Here [Lexer](https://github.com/Stephaniemotz/Antephanie-/wiki/Lexer) you will find the Lexer Generator and [Parser](https://github.com/Stephaniemotz/Antephanie-/wiki/Parser) you will find the Parser Generator.                                 
