@@ -1,13 +1,13 @@
 ## Decision Making
 
-If-Else: Reactants-Products
+If, Then, Elif, Else: Reactant, Product, Elif, Else
 
 Switch, Case, Break: Experiments, Reaction, Spill
 
 ## Looping
 
-For: Yields
+For: For
 
-While: Balance
+While: While
 
-Do-While: Lab-Report
+Do: Do
