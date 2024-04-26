@@ -1,5 +1,5 @@
 ## Arithmetic Operators
-Minus: [S] (Sulfur)
+Minus: -
 
 Plus: [P] (Phosphorus)
 
@@ -9,32 +9,34 @@ Div: [Dy] (Dysprosium)
 
 Mod: [Mo] (Molybdenum)
 
-## Assignment Operators
-TimesEqual: [Te] (Tellurium)
-
-DivEqual: [Ds] (Darmstadtium)
-
-PlusEqual: [Pa] (Protactinium)
-
-MinusEqual: [Mn] (Manganese)
-
-## Increment/ Decrement
 Increment: [In] (Indium)
 
 Decrement: [Md] (Mendelevium)
 
+## Assignment Operators
+TimesEqual: [Ts=]
+
+DivEqual: [Dy=]
+
+PlusEqual: [P=] 
+
+MinusEqual: [-=]
+
 ## Comparison Operators
-LessThan: [La] (Lanthanum) 
+Bang Equal: [No=]
 
-GreaterThan [Ga] (Gallium)
+Equal: =
 
-LessEq: [Li] (Lithium)
+Equal Equal: ==
 
-GreatEq: [Ge] (Germanium)
+Less: <
 
-Equal: [Eu] (Europium)
+Less Equal: <=
 
-NotEqual: [Ne] (Neon)
+Greater: >
+
+Great Equal: >=
+
 
 ## Logical Operations
 Or: [O] (Oxygen)
@@ -43,23 +45,23 @@ And: [Am] (Americium)
 
 Not: [No] (Nobelium)
 
-LOr: [Lr] (Lawrencium)
-
-LAnd: [Al] (Aluminium)
-
-LNot: [Lu] (Lutetium)
-
 ## Literals 
 
-Int, Double, Identifier: This will be used to only take in float numbers, to represent atomic weight.
+Int, Double: This will be used to only take in float numbers, to represent atomic weight.
+
+Var: Independent
+
+Identifier: Identifier
 
 Print: Formula
 
 ## Comments
 
-Start Comments: #H20
+Start Comments: #PERIODIC
 
-End Comments H20#
+End Comments: PERIODIC#
+
+Single Comment: %
 
 ## Delimeters
 LParen: (
@@ -76,7 +78,7 @@ RBrace: }
 
 Comma: ,
 
-Period: 'Periodic'
+Period: .
 
 Semi: ;
 
